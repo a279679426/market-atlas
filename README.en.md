@@ -13,16 +13,19 @@ flowchart LR
 
 ## Quick start
 
-Use Node.js 24 to build both the React client and the server worker.
+Build and preview the client locally with Node.js 24.
 
 ```sh
 npm ci
-npm run build
+npx vite build --outDir client
+python3 -m http.server 8080 --bind 127.0.0.1 --directory client
 ```
 
-Inspect the `client/` assets and `dist/server/index.js`. For a UI preview run `npx vite --host 127.0.0.1` and open the printed URL.
+Open http://127.0.0.1:8080/ in your browser. The static server requires Python 3. For development, use `npx vite --host 127.0.0.1` instead.
 
 ## Usage notes
+
+The Vite client built on Node.js 24 and opened in a browser. Full packaging stopped while copying the missing .openai/hosting.json. Live market feeds were not tested.
 
 Full queries require worker routes and external sources. A client-only preview may lack API data. Treat bundled quotes as demonstration data.
 

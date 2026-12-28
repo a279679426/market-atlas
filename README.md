@@ -13,16 +13,19 @@ flowchart LR
 
 ## 快速开始
 
-用 Node.js 24 安装依赖并构建 React 前端与服务端 Worker。
+用 Node.js 24 先构建前端，再在本机查看。
 
 ```sh
 npm ci
-npm run build
+npx vite build --outDir client
+python3 -m http.server 8080 --bind 127.0.0.1 --directory client
 ```
 
-查看 `client/` 中的静态资源和 `dist/server/index.js`。仅查看界面时可执行 `npx vite --host 127.0.0.1`，打开终端显示的地址。
+在浏览器打开 http://127.0.0.1:8080/ 。本地静态服务需要 Python 3。只预览开发界面也可使用 `npx vite --host 127.0.0.1`。
 
 ## 使用说明
+
+用 Node.js 24 运行 Vite 构建并打开了静态前端。完整打包在复制缺失的 .openai/hosting.json 时中断。未验证实时行情。
 
 完整查询依赖 Worker 路由和外部数据源。前端预览可能缺少接口数据，内置行情适合演示。
 
