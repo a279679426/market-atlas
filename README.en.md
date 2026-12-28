@@ -1,6 +1,8 @@
 # Market Atlas
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/market-atlas.html)
+
+## How can I combine a market calendar, charts and research notes in a React dashboard?
 
 Explore a market calendar, quote charts and research reports in one classroom demo. Follow a topic from the overview to its supporting data.
 
