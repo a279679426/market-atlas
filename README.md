@@ -1,17 +1,29 @@
-# 经纬市场 / market-atlas
+# 经纬市场
 
-简体中文 · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
-**将金融情报按主题和市场视角组织到浏览页面。**
+从市场日历、行情图表和研究简报三个入口浏览金融信息，适合课堂演示不同信息如何在一个页面中关联。
 
-AI financial intelligence dashboard prototype.
+```mermaid
+flowchart LR
+  A["市场数据"] --> B["Worker 路由"] --> C["主题与日历"] --> D["图表与简报"]
+```
 
-课堂项目展示信息聚合、主题排版和产品原型设计。
+## 快速开始
 
-## 项目入口
+用 Node.js 24 安装依赖并构建 React 前端与服务端 Worker。
 
-[package.json](package.json)
+```sh
+npm ci
+npm run build
+```
 
-## 当前范围
+查看 `client/` 中的静态资源和 `dist/server/index.js`。仅查看界面时可执行 `npx vite --host 127.0.0.1`，打开终端显示的地址。
 
-课堂演示版，适合作为信息呈现案例。
+## 使用说明
+
+完整查询依赖 Worker 路由和外部数据源。前端预览可能缺少接口数据，内置行情适合演示。
+
+## 相关文件
+
+[src/main.jsx](src/main.jsx) · [server/worker.mjs](server/worker.mjs) · [server/calendar.mjs](server/calendar.mjs) · [build.mjs](build.mjs)
